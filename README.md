@@ -10,7 +10,7 @@ Built as a group project for our Information Technology course at Cebu Technolog
 |---|---|---|
 | ![Main menu](docs/screenshots/01-main-menu.png) | ![Login](docs/screenshots/02-login.png) | ![Sign up](docs/screenshots/03-sign-up.png) |
 
-> Screens after login (the dashboards) need a connected database. Add more screenshots in `docs/screenshots/` and link them here.
+> Screenshots of the System
 
 ## Features
 
@@ -31,26 +31,6 @@ Built as a group project for our Information Technology course at Cebu Technolog
 - JavaFX WebView, used only for the map picker
 - NetBeans (Ant) project
 
-## Project Structure
-
-```
-src/medflow/
-├── auth/          Main menu, login, sign up
-├── patient/       Patient dashboard and profile forms
-├── staff/         Clinic staff dashboard
-├── doctorstaff/   Doctor staff dashboard
-├── doctor/        Doctor dashboard and verification
-├── facility/      Clinic and hospital dashboards
-├── admin/         Programmer (admin) dashboard
-├── services/      Account, notification, reschedule, video services
-├── database/      Database connection
-├── components/    Shared dialogs and UI theme
-├── session/       Logged-in user session
-├── utils/         Helpers
-└── assets/        Images and icons
-lib/               MySQL connector
-docs/screenshots/  App screenshots
-```
 
 ## Setup
 
@@ -99,10 +79,6 @@ To check the connection, run `medflow.database.TestConnection`.
 The app expects a MySQL database named `medflow`. It uses these main tables: `users`, `patient_profiles`, `clinics`, `hospitals`, `doctor_profiles`, `staff_profiles`, `appointments`, `appointment_pending`, `appointment_history`, `appointment_reschedule_requests`, `doctor_availability`, `doctor_unavailability`, `medical_prescriptions`, `medical_receipts`, `system_notifications`, `help_messages`, and others.
 
 > The SQL schema file is not included yet. Export it from your MySQL server (`mysqldump --no-data medflow > schema.sql`) and add it to the repo so others can set up their own database.
-
-## Team
-
-Alvarez, Belarma, Dosdos, Emperial, Sigara, Sagarino
 
 ## License
 
