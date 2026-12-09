@@ -1,0 +1,7 @@
+# Copy this file to "db.properties" (same folder you run the app from) and fill it in.
+# db.properties is ignored by git so your password is never uploaded.
+db.host=YOUR_MYSQL_HOST
+db.port=3306
+db.name=medflow
+db.user=root
+db.password=YOUR_PASSWORD
